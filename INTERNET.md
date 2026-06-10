@@ -1,4 +1,4 @@
-INTERNET
+#INTERNET
    The internet is a global infrastructure that connects mult & TCP to share data.
 DIFFERENCES BETWEEN INTERNET AND WWW
    The Internet is the physical network infrastructure of computers, cables, and routers, while the World Wide Web (WWW) is just a collection of digital pages and websites that runs on top of that network.
