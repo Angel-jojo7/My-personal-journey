@@ -8,5 +8,4 @@ What project do I want to build?
 An application easy for all age group to use conveniently
 
 Skills to improve?
-My frontend skills and AI development skills
-
+My frontend development skills
